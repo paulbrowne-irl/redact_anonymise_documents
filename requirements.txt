@@ -13,8 +13,10 @@
 
 # list of required libs
 # fitz           # for reading pdfs
-python-docx     # for reading word documents
-stanza          # stanford NLP text analysis and manipulation
-pymupdf         # to support pdf reading 
-pandas          # table to hold word counts
-openpyxl        # for outputting excel file
+python-docx>=1.2.0,<2     # for reading word documents
+stanza>=1.15.0,<2          # stanford NLP text analysis and manipulation
+pymupdf>=1.28.2,<2         # to support pdf reading 
+pandas>=2.3.3,<3          # table to hold word counts
+openpyxl>=3.1.5,<4        # for outputting excel file
+# Security floor for PyTorch (Stanza dependency)
+torch>=2.13.0,<3
